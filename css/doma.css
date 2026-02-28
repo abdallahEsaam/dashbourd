@@ -1,0 +1,63 @@
+h1
+{ color :rgb(250, 249, 247);
+    background-image:url( ../swar/eh\ boon.jpeg) ;
+
+    background-repeat:repeat ; 
+    text-shadow: 4px 4px 6px #000000;
+    background-size: cover;
+    margin: 40px ,red,solid; 
+   padding: 800px ,500px ;
+   border: #000000;
+   border-width:12px,15px; ;
+   text-align: center;
+    } 
+  .parent div{
+    background-color: rgb(200, 180, 250);
+    padding: 10px 10px;
+    margin: 20px red;
+    border: 5px solid rgb(30, 20, 30); 
+    text-align: center; 
+    float: left;
+    width: 30%;
+  }
+  .one {
+    background-color: red ;
+    margin-top: 30px;
+
+  }
+ .two { 
+    background-color: blue;
+ }
+ table {  
+  border: 5px solid black;
+  background-color: rgb(246, 245, 247);
+  width: 400px;
+}
+ .table td {
+  border: 5px solid black;
+  padding: 15px;
+  margin: 10px; ;
+ }
+ .table thead td { 
+  background-color: rgb(100, 150, 200); 
+   text-align: center;
+   border: 10px solid rgb(38, 17, 224);
+  font-size: 20px;
+  padding: 20px, 30px ;
+ }
+ :empty {   
+  border: 1px solid black; 
+ }
+ p:first-letter { 
+  display: inline-block;
+  font-size: 200%; 
+  color: red;
+ }
+ p::selection { 
+  background-color: rgb(15, 155, 22); 
+  color: rgb(221, 12, 12); 
+ }
+  .me::selection{  
+  background-color: rgb(255, 255, 0); 
+  color: rgb(0, 0, 0); 
+ }

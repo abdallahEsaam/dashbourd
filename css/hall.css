@@ -1,0 +1,151 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+} 
+body{
+    background-color: rgb(236, 236, 236);
+}
+.all{
+    background-image: url( ../swar/xm-ai-images-1200px-png.png.webp); 
+    background-size:cover;
+    height:96vh ;
+
+}
+.container{
+    max-width: 1200px;
+    width: 95%;
+    margin: auto;
+    
+}
+nav{
+    padding: 20px;
+    box-shadow: 0 4px 8px black;
+}
+nav .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+ul{
+    list-style: none;
+    display: flex; 
+    gap: 20px;
+    cursor: pointer;   
+}
+
+.logo{
+    
+     font-size: 25px;
+    font-weight: bold;
+    color: rgb(240, 245, 245);
+}
+
+.cl{
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    background: blue;
+    display:flex ;
+}
+.clll{
+    display:flex ;
+    align-items: center;
+    gap: 35%;
+    height: 35px;
+}
+.search{
+    
+    padding: 8px 15px;
+    border:none;
+    border-radius: 10px;
+    width: 400px;
+    text-align: center;
+}
+select{
+    border: none;
+    background:none ;
+    color: #1e269c;
+    font-weight: bold;
+}
+.hero-container{
+     display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    padding: 0 20px;
+    
+    margin: 50px auto;
+    gap: 40px;
+}
+.hero-text{
+     margin-bottom: 20px;
+    color: rgb(243, 247, 247);
+    font-size: 2rem;
+}
+.hero-text p{
+    margin-bottom: 20px;
+    color: rgb(165, 171, 248);
+}
+.get{
+     cursor: pointer;
+    background-color: rgb(49, 49, 189);
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 5px;
+   transition: transform 0.3s , box-shadow 0.3s ;
+   font-weight: bold;
+}
+.get:hover{
+    box-shadow:0 8px 5px rgb(0, 0, 0.2) ;
+     transform: translateY(-20px) scale(1.05);
+}
+
+.icona{
+/*     
+     display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+ margin: 20px auto;
+    gap: 20px; */
+    width: 85%;
+    display: flex;
+    justify-content: space-evenly;
+    gap: 25px;
+
+    
+}
+
+.one{
+    /* display: flex;
+    height:100px ;
+    width:100px ;
+    background: white;
+     margin-bottom: 10px;
+    color: rgb(48, 9, 110);
+    font-size: 1.2rem;
+} */
+ display: flex;
+ justify-content: space-between;
+ background: #fff;
+ padding: 30px 25px;
+ align-items: self-start;
+ flex: 1;
+ transition: 0.3s;
+ border-radius: 15px;
+}
+    
+.one img{
+    height: 60px;
+    margin-bottom: 20px;
+}
+.one h3{
+    font-size: 18px;
+    margin-bottom: 15px;
+    font-weight: 600;
+}

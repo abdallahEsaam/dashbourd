@@ -1,0 +1,258 @@
+h1{ 
+    color :rgb(241, 169, 23); 
+    background-image:url( ../swar/eh\ boon.jpeg) ; 
+    background-repeat:repeat ;  
+    text-shadow: 4px 4px 6px #000000; 
+    background-size: cover; 
+    margin: 40px ; 
+    padding: 20px 41px ; 
+    height: 100px;
+    width: auto;
+    text-align: center;   
+    border-radius: 30px 20px;
+} 
+ul{ 
+    list-style: none;
+}
+ul li{ 
+    position: relative;
+    color: rgb(255, 0, 0); 
+    font-size: 20px; 
+    margin: 10px ; 
+    padding: 5px ; 
+
+} 
+ul li::before{ 
+    
+    content: "";
+    position:absolute;
+    width: 0px;
+    height: 0px;
+    left: -20px;
+    top: 50%;
+    border-width: 10px;
+    border-style: solid;
+    border-color: transparent blue transparent transparent;
+    margin-top: -10px;
+}
+img{ 
+    background-color: rgb(51, 3, 3); 
+    padding: 10px 10px ; 
+    margin: auto ; 
+    height: 200px; ;   
+    width: 200px;
+    border-radius: 50% ; 
+    bottom: -30px;
+    
+    
+}
+select { 
+    background-color:rgb(150, 150, 153); 
+    padding: 10px 10px ; 
+    margin: 10px ; 
+    border: 5px solid rgb(30, 20, 30);  
+    font-size: 10px; 
+    text-align: center;
+
+}
+.content{ 
+    display: flex;
+}
+.sh { 
+    background-color: rgb(200, 180, 250); 
+    padding: 20px 20px ; 
+    margin: 20px  auto;   
+    text-align: center; 
+    width: 300px;
+    box-shadow: 10px 10px 5px grey inset;
+}
+.parent { 
+    width: 600px;
+    margin: auto;
+    background-color: rgb(243, 201, 146);
+    padding: 30px;
+    overflow: hidden;
+}
+.one { 
+    background-color: red ; 
+    width: 300px;
+    float: left; 
+    border:  10px solid black;
+    box-sizing: border-box;
+    padding: 20px;
+}
+.four { 
+    background-color: rgb(128, 128, 129);
+    width: 300px;
+    height: 150px;
+    /* height: 100px;
+     transition-duration: 2s;
+     transition-delay: 0.5s;
+     transition-timing-function: ease-in-out;
+        transition-property: width; */
+    transition: width 2s ease-in-out 0.5s;
+}  
+.four:hover { 
+    width: 200px;
+    
+}
+.pop { 
+    width: 400px;
+    height: 200px;
+    margin: auto;
+    background-color: rgb(200, 250, 200);
+    padding: 10px;
+    overflow: hidden;
+}
+.pop.five,
+.pop.six { 
+    width: 50%;
+    height: 100%;
+    float: left;
+}
+.five{
+    background-color: rgb(199, 192, 192);
+}
+.six { 
+    background-color: rgb(226, 240, 226);
+}
+.up { 
+    color: #fcf9f9;
+    height: 90px;
+    width: 50%;
+    background-color: rgb(255, 255, 0);
+    margin-bottom:  20px; ;
+}
+.down { 
+    color: #fcf9f9;
+    height: 90px;
+    width: 50%;
+    background-color: rgb(0, 0, 255);
+    margin-top: 20px;
+}
+
+* {
+    box-sizing: border-box;
+}
+.flex {
+
+    background-color: red ; 
+    width: 600px;
+  
+    margin: 20px auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+.flex div { 
+
+background-color: rgb(197, 100, 4); 
+    padding: 20px;
+    width: calc(97%/4);
+    text-align: center;
+    color: white;
+    
+}
+.float{
+    background-color: rgb(100, 150, 200); 
+    width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+ float: left;   
+}
+.float div{
+    background-color: rgb(200, 180, 250);
+    padding: 10px 10px;
+    text-align: center; 
+    width: 25%;
+    float : left;
+    margin: 20px auto;
+}
+.haa 
+{ 
+   height: 80px;
+}    
+  * {
+    box-sizing: border-box;
+    margin: 0;
+  }
+  body{ 
+ font-family: Arial, Helvetica, sans-serif;
+  }
+  .container {
+    
+    width: 200px;
+    margin: 40px auto;
+    perspective: 1000px;
+  }
+
+
+    @keyframes changeColor { 
+        from 0% { background-color: rgb(33, 9, 165); }
+         to  25% { background-color: rgb(100, 150, 200); }
+         to 50% { background-color: rgb(255, 255, 0); }
+         to 75% { background-color: rgb(255, 0, 255); }
+        to 100% { background-color: rgb(33, 9, 165); }
+    }
+
+  .box { 
+    position: relative;
+    width: 100%;
+    height: 150px;
+    transform-style: preserve-3d;
+        transition: transform 1.6s;
+    
+    transform-origin: center right;
+  }
+  .box:hover { 
+    transform: rotateY(-180deg);
+
+  }
+  .box .face { 
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    
+    color: rgb(27, 27, 29);
+    display:     inline-flex;
+     align-items: center;
+   
+    justify-content: center;
+    font-size: 24px;
+   font-weight: bold;
+    backface-visibility: hidden;
+    transition: transform 1.6s;
+    animation-name: changeColor;
+    animation-duration: 8s;
+
+  }
+    .box .back { 
+        background-color: rgb(100, 150, 200);
+        transform: rotateY(180deg);
+     
+    }
+    .box .front { 
+        background-color: rgb(33, 9, 165); 
+    }
+    @keyframes spin { 
+         0% { transform: rotate(0deg); }
+         100% { transform: rotate(360deg); }
+    }
+.laaf { 
+    width: 100px;
+    height: 100px;
+   
+   background-color:gray ;
+   position: absolute;
+  
+   left: 50%;
+  margin-top: -50px;
+  margin-left: -50px;
+  border-radius: 50%;
+  border: 4px solid rgb(53, 45, 20);
+  animation-name: spin;
+  animation-duration: 5s;
+  animation-iteration-count: 3;
+  border-left-color: transparent;
+  transition: transform 0.5s;
+}

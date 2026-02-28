@@ -1,0 +1,72 @@
+ h1 {
+    color: blue;
+    font-size: 18px;
+ }
+ * {
+    box-sizing: border-box;
+ }
+ .flex div {
+    background-color: rgb(25, 2, 83);
+    padding: 10px 10px;
+   margin-right: 20px ;
+   color: white; 
+   text-align: center;
+    width: 80px;
+ }
+    .flex {
+        background-color: rgb(150, 200, 250);
+        width: 800px;
+        height: 400px;
+        margin: 20px auto;
+        padding: 20px;
+        display: flex;
+       align-items: flex-start;
+    }
+
+    .ANA { 
+    background-color: hsl(251, 89%, 18%);
+     width: 400px;
+     height: 400px;
+        margin:  auto;
+        display: flex;
+        text-align: center;
+        border-radius: 50%;
+        align-items: center;
+        position: relative;
+        justify-content: center;
+    }
+   .ANA span { 
+        position: relative;
+    font-size: 40px;
+        color: rgb(236, 235, 241);
+        font-weight: bold;
+    }
+    .ANA::before { 
+        content: "";
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        border: 8px solid transparent;
+        border-top: 8px solid #2196F3;
+        border-left: 8px solid #2196F3;
+        border-radius: 50%;
+        background-color: rgb(131, 120, 120);
+    } 
+    .parent {
+    background-color: rgb(12, 30, 48);
+    width: 800px;
+    height: 400px;
+    margin: 20px auto;
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    }
+
+.parent div{
+    background-color: rgb(200, 180, 250);
+    padding: 10px 10px;
+    color: rgb(6, 6, 160);
+ font-size: 30px;
+ font-weight: bold;
+    text-align: center; 
+   
+  }

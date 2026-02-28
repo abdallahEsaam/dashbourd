@@ -1,0 +1,152 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient( 135deg , #253e68, #425ba7) ;
+}
+.login-page{
+    display: flex;
+    width: 950px;
+background: #fff;
+border-radius: 10px;
+overflow: hidden;
+box-shadow: 0 15 40 rgba(0,0,0,0.2);
+}
+.login-form{ 
+    
+    padding: 56px 85px;
+}
+.login-form h1{
+    margin-bottom: 10px; 
+    font-size: 20px;
+}
+.login-form p {
+    color: #777;
+    margin-bottom: 30px;
+    font-size:14px ;
+    position: relative;
+    padding-bottom: 10px;
+}
+.login-form p::after{
+    content:"";
+    position: absolute;
+    height: 1px;
+    width: 100%;
+    background-color: #ccc;
+    left: 0;
+    bottom: -4px;
+
+}
+.user,
+.pass{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+label{
+    margin-bottom: 5px;
+    font-size: 12px;
+    font-weight: 500;
+}
+input{
+     height: 30px;
+     padding: 0 10px;
+     border: 1px solid #ccc;
+     border-radius: 4px;
+     outline: none;
+     
+}
+input:focus{ border-color: #2563eb;
+
+}
+.pass-top{
+    display: flex;
+    justify-content: space-between;
+    align-items:center ;
+    margin-bottom: 4px;
+}
+.pass-top a{
+    text-decoration: none;
+    font-size: 12px;
+}
+.cap{
+    display: flex;
+    
+    gap: 40px;
+    margin-bottom: 20px;
+}
+.cap-dis{
+display: flex;
+flex-direction: column;
+}
+.cap-pox{
+    display: flex;
+    gap: 10px;
+    align-items:center ;
+}
+.cap-code{
+    padding: 6px 25px;
+    border-radius: 4px;
+    font-weight: bold;
+    border: 1px solid #ddd;
+    
+}
+.cap-input{
+    display: flex;
+    flex-direction: column;
+}
+button{
+    width: 100%;
+    color: #ddd;
+    background: #2563eb;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+    font-size: 15px;
+    height: 35px;
+}
+.line{
+    display: flex;
+    justify-content: center;
+}
+.pr{
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin: 15px 0;
+    gap: 10px;
+}
+.pr .line{
+    flex: 1;
+    height: 1px;
+    background-color: #ccc;
+}
+span{
+    font-size: 16px;
+    color: #777;
+}
+.social-log{
+    display: flex;
+    gap: 15px;
+    margin-top: -10px;
+    margin-bottom: 0px;
+}
+.social-btn{
+    flex: 1;
+    background-color: #fdfbfb;
+    color: #242020;
+    border: 1px solid #3d3c3c;
+    height: 30px;
+}
+
+
+
+
+

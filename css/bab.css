@@ -1,0 +1,128 @@
+*{ 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body {
+    background-color: #f0f0f5;
+}
+nav {
+    background-color: #fff;
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+}
+.nav-bar {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+.nav-bar a {
+    text-decoration: none;
+    color: #373680;
+    font-size: 16px;
+    transition: color 0.3s ease;
+    font-weight: 500;
+}
+.nav-bar a:hover {
+    color: #007bff;
+}
+.login-btn {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.login-btn:hover {
+    background-color: #1f10e7;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+.hero { 
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    padding: 0 20px;
+    max-width: 1200px;
+    margin: 50px auto;
+    gap: 40px;
+}
+.hero-text { 
+    color: #140736;
+    margin-bottom: 20px;
+    font-size: 3rem;
+}
+.hero-text p { 
+    color: #747272;
+    line-height: 1.5;
+    margin-bottom: 30px;
+}
+.hero-buttn { 
+    display:  flex;
+    gap: 20px;
+}
+.primary-btn { 
+    padding: 15px 30px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: transform 0.3s , box-shadow 0.3s ;
+}
+.primary-btn:hover {
+    transform: translateY(1.05px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+}
+.secondary-btn { 
+    padding: 15px 30px;
+    background-color: #fff;
+    color: #007bff;
+    border:none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.3s  background-color 0.3s ease, color 0.3s ease;
+}
+.secondary-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+.hero-image {
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+.hero-image img {
+    width: 80%;
+    max-width: 400px;
+    border-radius: 20px;
+    transition: transform 0.3s ease;
+    transform:translateY( -20px) ;
+}
+.hero-image img:hover {
+    transform: translateY(-30px) scale(1.05);
+}
+.ribbon {
+    position: absolute;
+    top: 2px;
+    right: 15px; 
+    background-color: #ff4757;
+    color: #fff;
+    padding: 8px 25px;
+    font-size: 14px;
+    font-weight: bold;
+    transform: rotate(45deg);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 10px; 
+}
+    

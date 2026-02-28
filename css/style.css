@@ -1,0 +1,76 @@
+h1 {  
+    color :rgb(250, 249, 247); 
+    background-image:url( ../swar/eh\ boon.jpeg) ; 
+    background-repeat:repeat ;  
+    text-shadow: 4px 4px 6px #000000; 
+    background-size: cover; 
+    margin: 40px ; 
+    padding: 20px 41px ; 
+    border: 12px solid #000000;  
+    text-align: center;
+}
+.parent {
+    margin-bottom: 20px;
+    overflow: hidden;
+    counter-increment :  members-counter; 
+}
+.user { 
+    background-color: rgb(150, 200, 250); 
+    padding: 10px 10px; 
+    margin-right: 20px ; 
+    border: 2px solid rgb(30, 20, 30);  
+    text-align: center; 
+    float: left; 
+    width: 50px; 
+    height: 55.5px;
+    font-size: 50px;
+}  
+.one { 
+    background-color: rgb(20, 136, 151) ; 
+    padding: 20px;
+    width: 600px;
+    float: left;
+    position: relative; 
+} 
+.one::after { 
+    content:  counter(members-counter)  ; 
+    position: absolute;
+    width: 10px;  
+    height: 10px;
+    padding: 6px;
+    background-color: rgb(243, 73, 144);
+    font-size: large;
+    text-align: center;
+    top: 50%;
+    margin-top: 10px;
+
+}
+.one::before { 
+    content: "";
+    position:absolute;
+    width: 0px;
+    height: 0px;
+    left: -20px;
+    top: 50%;
+    border-width: 10px;
+    border-style: solid;
+    background-color: rgb(243, 236, 236);
+    border-color: transparent blue transparent transparent;
+    margin-top: -10px;
+}
+.two { 
+    background-color: rgb(250, 200, 150); 
+    padding: 20px;
+    width: 600px;
+    float: left;
+    position: relative; 
+}
+.three { 
+    background-color: rgb(150, 250, 200); 
+    padding: 20px;
+    width: 600px;
+    height: 50px;
+    float: left;
+    position: relative; 
+
+}
